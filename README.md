@@ -6,7 +6,7 @@
 |---|---|
 | **Mahasiswa** | FAZA RIZAL ANNAFI |
 | **NIM** | 2411100 |
-| **Kelas** | IFB5A (Kelompok 1) |
+| **Kelas** | IFB5A|
 | **Framework** | Flutter (Android) |
 | **Backend** | Firebase (Auth + Firestore) |
 | **Integrasi** | VirusTotal API v3 |
