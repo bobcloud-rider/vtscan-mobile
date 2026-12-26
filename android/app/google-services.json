@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "684513717622",
+    "project_id": "vtscan-mobile",
+    "storage_bucket": "vtscan-mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:684513717622:android:5ab2b5428bb8e8bfc4de57",
+        "android_client_info": {
+          "package_name": "com.example.vtscan_android"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "684513717622-ap6a2a6e39lflerjs4hce2t4kin4mum8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.vtscan_android",
+            "certificate_hash": "0ee815f3b051cfbf0ca18a30273332a0e64121ab"
+          }
+        },
+        {
+          "client_id": "684513717622-fvr3tqn86el3ncgl67hlfnos9h2004e3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIscXaZ8Pp2Xmvc0YDCmaCOzDrXXnPSWk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "684513717622-fvr3tqn86el3ncgl67hlfnos9h2004e3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

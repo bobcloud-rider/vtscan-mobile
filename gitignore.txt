@@ -1,0 +1,65 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code
+.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android related
+**/android/**/gradle-wrapper.jar
+**/android/.gradle
+**/android/local.properties
+**/android/**/GradleWrapperMain.java
+**/android/key.properties
+*.jks
+*.keystore
+
+# Gradle files
+**/android/gradlew
+**/android/gradlew.bat
+**/android/gradle/wrapper/gradle-wrapper.properties
+.gradle/
+
+# iOS/XCode related (tidak dipakai, jaga-jaga)
+**/ios/**/*.mode1v3
+**/ios/**/*.[nN]ib
+**/ios/*.xcuserstate
+**/ios/Pods/
+
+# Secrets — JANGAN commit
+google-services.json.bak
+*.env
+api_key.txt
+
+# Test files
+test_files/
